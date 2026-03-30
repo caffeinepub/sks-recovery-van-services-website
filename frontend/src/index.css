@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Light mode - Professional towing service theme */
+        /* Warm orange/amber primary for emergency/towing services */
+        --background: 0.99 0 0;
+        --foreground: 0.15 0.02 260;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.02 260;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.02 260;
+        
+        /* Vibrant orange for primary actions */
+        --primary: 0.65 0.22 45;
+        --primary-foreground: 0.99 0 0;
+        
+        /* Deep blue-gray for secondary */
+        --secondary: 0.92 0.01 260;
+        --secondary-foreground: 0.15 0.02 260;
+        
+        --muted: 0.96 0.01 260;
+        --muted-foreground: 0.50 0.02 260;
+        
+        --accent: 0.95 0.02 45;
+        --accent-foreground: 0.15 0.02 260;
+        
+        --destructive: 0.55 0.24 25;
+        --destructive-foreground: 0.99 0 0;
+        
+        --border: 0.90 0.01 260;
+        --input: 0.90 0.01 260;
+        --ring: 0.65 0.22 45;
+        
+        --chart-1: 0.65 0.22 45;
+        --chart-2: 0.55 0.18 220;
+        --chart-3: 0.60 0.20 140;
+        --chart-4: 0.50 0.16 280;
+        --chart-5: 0.70 0.18 30;
+    }
+
+    .dark {
+        /* Dark mode - Professional with warm accents */
+        --background: 0.12 0.02 260;
+        --foreground: 0.98 0.01 260;
+        
+        --card: 0.16 0.02 260;
+        --card-foreground: 0.98 0.01 260;
+        
+        --popover: 0.14 0.02 260;
+        --popover-foreground: 0.98 0.01 260;
+        
+        /* Bright orange for dark mode visibility */
+        --primary: 0.70 0.24 45;
+        --primary-foreground: 0.12 0.02 260;
+        
+        --secondary: 0.20 0.02 260;
+        --secondary-foreground: 0.98 0.01 260;
+        
+        --muted: 0.22 0.02 260;
+        --muted-foreground: 0.65 0.02 260;
+        
+        --accent: 0.25 0.03 45;
+        --accent-foreground: 0.98 0.01 260;
+        
+        --destructive: 0.60 0.24 25;
+        --destructive-foreground: 0.98 0.01 260;
+        
+        --border: 0.25 0.02 260;
+        --input: 0.25 0.02 260;
+        --ring: 0.70 0.24 45;
+        
+        --chart-1: 0.70 0.24 45;
+        --chart-2: 0.60 0.20 220;
+        --chart-3: 0.65 0.22 140;
+        --chart-4: 0.55 0.18 280;
+        --chart-5: 0.75 0.20 30;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}

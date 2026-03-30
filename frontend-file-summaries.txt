@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the entire app with ThemeProvider and renders all page sections (Header, Hero, About, Services, Gallery, RequestTowForm, Contact, Footer) with WhatsAppButton, and Toaster for notifications.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching all content, services, gallery images, and submitting tow requests with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Fixed navigation header with logo, desktop/mobile navigation menu, scroll effects, and prominent call button with smooth scrolling to sections.",
+  "frontend/src/components/Hero.tsx": "Hero section with background image overlay, company tagline, CTA buttons, and quick info cards displaying 24/7 availability, phone number, and location.",
+  "frontend/src/components/About.tsx": "About section displaying company mission, experience, service area, and key features in a grid layout with icons.",
+  "frontend/src/components/Services.tsx": "Services section showing towing and recovery services in a responsive card grid with properly typed Lucide icons, supporting both backend data and default services with TypeScript type safety.",
+  "frontend/src/components/Gallery.tsx": "Gallery section displaying fleet and operations images in a responsive grid with hover effects and image overlays.",
+  "frontend/src/components/RequestTowForm.tsx": "Comprehensive tow request form with validation using react-hook-form, collecting customer details, vehicle information, location, and issue description with success/error handling.",
+  "frontend/src/components/Contact.tsx": "Contact section with contact information cards (phone, address, business hours) and embedded Google Maps showing Vijayawada location.",
+  "frontend/src/components/Footer.tsx": "Footer with company info, quick links, services list, contact details, social media icons, and caffeine.ai attribution.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring warm orange/amber primary colors for towing service branding, professional blue-gray accents, and full light/dark mode support.",
+  "frontend/src/components/WhatsAppButton.tsx": "Floating WhatsApp chat button component fixed at bottom-right with WhatsApp green styling, hover effects, animated ping indicator, and opens chat with prefilled message for towing assistance."
+}
